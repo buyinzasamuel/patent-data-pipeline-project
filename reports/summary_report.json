@@ -1,0 +1,30 @@
+{
+  "total_patents": 2,
+  "top_inventors": [
+    {
+      "name": "Inventor Two",
+      "patent_count": 1
+    },
+    {
+      "name": "Inventor One",
+      "patent_count": 1
+    }
+  ],
+  "top_companies": [
+    {
+      "name": "Company Two",
+      "patent_count": 1
+    },
+    {
+      "name": "Company One",
+      "patent_count": 1
+    }
+  ],
+  "top_countries": [
+    {
+      "country": "US",
+      "patent_count": 2,
+      "share": 1.0
+    }
+  ]
+}

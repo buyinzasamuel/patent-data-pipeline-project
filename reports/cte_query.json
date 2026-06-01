@@ -1,0 +1,12 @@
+[
+  {
+    "country":"US",
+    "name":"Inventor One",
+    "patent_count":1
+  },
+  {
+    "country":"US",
+    "name":"Inventor Two",
+    "patent_count":1
+  }
+]
